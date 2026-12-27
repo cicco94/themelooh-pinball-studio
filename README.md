@@ -196,3 +196,4 @@ project.godot               demo project (this repository opens directly in Godo
 - Full credits: [`CREDITS.md`](CREDITS.md).
 
 If you use this project in research or a publication, please cite it (see [`CITATION.cff`](CITATION.cff)).
+
