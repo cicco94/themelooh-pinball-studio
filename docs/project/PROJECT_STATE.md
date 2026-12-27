@@ -12,7 +12,8 @@
 | Last update of this file | 2026-12-27 |
 
 ## CI
-`.github/workflows/test.yml` runs all 12 test suites for pushes to every branch, as well as pull request events.
+`.github/workflows/test.yml` runs all 12 test suites for pushes to every branch, as well as pull request events. The
+window-based acceptance suite uses a fixed 60 FPS for deterministic frame-timed animation checks.
 
 ## Status legend
 NOT_STARTED · PLANNED · IN_PROGRESS · IMPLEMENTED (works, not fully verified) · TESTED (automatic tests run and
