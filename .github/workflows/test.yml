@@ -1,11 +1,11 @@
 name: Tests
-# Every push to main runs the same 12 test suites of the editor, in parallel. Each suite prints a line
+# Every branch push runs the same 12 test suites of the editor, in parallel. Each suite prints a line
 # "... 0 FALLITI" (0 failed) when everything passes.
 on:
   pull_request:
     types: [opened, synchronize, reopened]
   push:
-    branches: [main]
+    branches: ['**']
   workflow_dispatch:
 jobs:
   suite:

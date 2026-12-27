@@ -2,6 +2,8 @@
 
 Run **all** suites before and after every significant change. Commands: `../testing/TEST_MATRIX.md` §A (the same
 commands as the CI in `.github/workflows/`). Only the last real run is kept here; older runs are in `history/`.
+On 2026-12-27 the CI trigger was expanded to every branch push; this configuration-only change did not execute the
+test suites, so the last actual run remains the one listed below.
 
 | Suite | Scene | Needs window | Last result | Date | Version |
 |---|---|---|---|---|---|
