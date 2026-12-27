@@ -3,6 +3,7 @@ name: Tests
 # "... 0 FALLITI" (0 failed) when everything passes.
 on:
   pull_request:
+    types: [opened, synchronize, reopened]
   push:
     branches: [main]
   workflow_dispatch:
